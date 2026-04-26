@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next\")",
+      "Bash(pkill -f \"node\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill:*)",
+      "Bash(xargs grep:*)",
+      "Bash(echo \"Server starting with PID $!\")",
+      "Bash(curl:*)",
+      "Bash(grep:*)",
+      "Bash(npx tsc:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(npx next:*)",
+      "Bash(cp \"C:\\\\Users\\\\victo\\\\OneDrive\\\\Desktop\\\\PETIT_SITE\\\\CAVALO_MARINHO.png\" \"C:\\\\Users\\\\victo\\\\OneDrive\\\\Desktop\\\\PETIT_SITE\\\\public\\\\images\\\\CAVALO_MARINHO.png\")",
+      "Bash(cp \"C:\\\\Users\\\\victo\\\\OneDrive\\\\Desktop\\\\PETIT_SITE\\\\KATHLEN.jpeg\" \"C:\\\\Users\\\\victo\\\\OneDrive\\\\Desktop\\\\PETIT_SITE\\\\public\\\\images\\\\KATHLEN.jpeg\")",
+      "Bash(npx payload *)",
+      "Bash(npx cross-env *)",
+      "Bash(kill %1)",
+      "WebSearch",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
